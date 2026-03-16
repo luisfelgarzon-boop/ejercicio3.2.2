@@ -27,6 +27,7 @@ public class FechaControlador {
         int d2 = vista.pedirDia();
         int m2 = vista.pedirMes();
         int a2 = vista.pedirAño();
+        System.out.println("este es el ultimo cambio");
 
         Fecha f2 = new Fecha(d2, m2, a2);
 
